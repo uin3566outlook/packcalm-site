@@ -4,7 +4,7 @@ import './globals.css';
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
-  'https://uin3566outlook.github.io/packcalm-site/';
+  'https://packgo.airapplab.com/';
 const socialImageUrl = new URL('og.jpg', siteUrl).toString();
 
 const geistSans = Geist({

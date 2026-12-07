@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/postcss';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? '/packcalm-site/' : '/',
+  base: './',
   css: { postcss: { plugins: [tailwindcss()] } },
   plugins: [react()],
   build: {
